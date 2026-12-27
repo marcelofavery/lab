@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab</title>
+<meta name="description" content="Apps e experimentos para o dia a dia.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffd84d,#17130a);--ink:light-dark(#1b1608,#fff1bd)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:40px 16px 56px}
+h1{font-size:clamp(72px,24vw,180px);font-weight:900;line-height:.85;margin:0}
+.lead{font-size:20px;margin:16px 0 32px}
+#apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;list-style:none;margin:0;padding:0}
+#apps a{display:block;height:100%;background:#00603a;color:#fff;text-decoration:none;border-radius:16px;overflow:hidden}
+#apps a:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+#apps svg{display:block;width:100%;height:auto}
+#apps div{padding:16px 18px 20px}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px}
+#apps p{margin:0}
+</style></head><body><main>
+<h1>Lab</h1>
+<p class="lead">Apps e experimentos para o dia a dia.</p>
+<ul id="apps">
+<!-- Para adicionar um app: crie a pasta dele e copie este <li> -->
+<li><a href="chuva/">
+<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#dfe8dc"/><ellipse cx="205" cy="80" rx="88" ry="58" fill="#4aa8d8"/><ellipse cx="215" cy="78" rx="54" ry="35" fill="#ffd21f"/><ellipse cx="224" cy="76" rx="25" ry="17" fill="#e5482d"/><path d="M20 20C90 40 90 110 170 120S270 150 305 168" fill="none" stroke="#fff" stroke-width="13"/><path d="M20 20C90 40 90 110 170 120S270 150 305 168" fill="none" stroke="#33443b" stroke-width="7"/><circle cx="118" cy="98" r="13" fill="#1a73e8" stroke="#fff" stroke-width="5"/></svg>
+<div><h2>Chuva na estrada</h2><p>Veja no radar se vai pegar chuva no caminho, para onde ela vai e a melhor hora de sair. Estado de São Paulo.</p></div></a></li>
+</ul></main></body></html>
